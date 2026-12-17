@@ -1,0 +1,17 @@
+body {
+    background-color: lightgrey;
+}
+
+.subtitle {
+    color: dimgrey;
+}
+
+.section-title {
+    color: darkblue;
+    background-color: lightblue;
+}
+
+#contact-box {
+    background-color: lightblue;
+    text-align: center;
+    }
